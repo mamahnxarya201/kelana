@@ -1,6 +1,9 @@
 # Kelana
 
 A local-only Svelte 5 thinking workspace, implemented from the supplied Kelana product and interaction specification.
+<img width="1920" height="1042" alt="HSt2AcdasAAkBum" src="https://github.com/user-attachments/assets/48832674-3db3-4a49-874f-7674bc3ca387" />
+<img width="1920" height="1042" alt="HSt1_-vbMAAIJKl" src="https://github.com/user-attachments/assets/daba4281-0018-47bf-b3ee-f2d3d3fe1f34" />
+
 
 ## Run the included build
 
